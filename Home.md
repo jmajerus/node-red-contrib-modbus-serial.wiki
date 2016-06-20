@@ -18,3 +18,7 @@ Select or create a new configuration node:
 Edit the module's configuration node to specify serial port and either RTU or ASCII (RTU currently supported).
 
 ![edit modbus master config](https://raw.githubusercontent.com/jmajerus/images/master/edit-modbus-master-config.png)
+
+This project uses the following node npm packages:
+[Modbus-serial](https://www.npmjs.com/package/modbus-serial),
+[serialport](https://www.npmjs.com/package/serialport)
