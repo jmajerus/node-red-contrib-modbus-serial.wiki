@@ -9,3 +9,12 @@ sort by price+shipping=lowest to higest)
 ### 4 channel:
 ![Modbus 4chan](https://raw.githubusercontent.com/jmajerus/images/master/Modbus-4chan.png)
 
+##Using the node red module:
+
+Select or create a new configuration node:
+
+![modbus serial config](https://raw.githubusercontent.com/jmajerus/images/master/modbus-serial-config.png)
+
+Edit the module's configuration node to specify serial port and either RTU or ASCII (RTU currently supported).
+
+![edit modbus master config](https://raw.githubusercontent.com/jmajerus/images/master/modbus-serial-config.png)
